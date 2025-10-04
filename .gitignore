@@ -1,0 +1,5 @@
+wandb/*
+.venv/*
+__pycache__/*
+exp_ctc_bilstm/*
+notebooks/*
